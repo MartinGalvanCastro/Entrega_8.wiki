@@ -11,3 +11,6 @@
 
 ## Repositorio Incidencias
 [Repo Incidencias](https://github.com/MartinGalvanCastro/MISW-4103-Pruebas-Automatizadas/issues)
+
+## Retroalimentacion:
+![image](https://github.com/MartinGalvanCastro/Entrega_8/assets/60187147/de3fe1f2-3c4e-4387-b9e0-1cef0a52e1d1)
